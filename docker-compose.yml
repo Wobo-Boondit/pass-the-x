@@ -1,0 +1,11 @@
+services:
+  pass-the-x:
+    build: .
+    container_name: pass-the-x
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8793:8793"
+    mem_limit: 1g
+    read_only: true
+    tmpfs:
+      - /tmp
